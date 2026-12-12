@@ -1,70 +1,44 @@
-# Getting Started with Create React App
+# Cupid Doggie Spa
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Website for Cupid Doggie Spa, a dog grooming business in La Habra, CA.
 
-## Available Scripts
+Built with [React](https://react.dev) and [Vite](https://vite.dev).
 
-In the project directory, you can run:
+## Run it locally
 
-### `npm start`
+You need [Node.js](https://nodejs.org) 20 or newer.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+```bash
+npm install      # once, after cloning
+npm run dev      # start a local preview at http://localhost:5173
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Other commands
 
-### `npm test`
+| Command           | What it does                                     |
+| ----------------- | ------------------------------------------------ |
+| `npm test`        | Run the tests (watches for changes)              |
+| `npm run build`   | Build the production site into `dist/`           |
+| `npm run preview` | Serve the built `dist/` folder locally           |
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Project layout
 
-### `npm run build`
+```
+index.html        Page shell (title, fonts, favicon)
+public/           Files served as-is (images, favicon)
+src/App.jsx       Site content and navigation
+src/App.css       Site styles
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Deploying
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+The site deploys to Netlify. `netlify.toml` tells Netlify to run
+`npm run build` and publish the `dist/` folder. Every push to the default
+branch redeploys the live site, and every pull request gets a preview link.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Workflow
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+1. Create a branch for each change: `git checkout -b add-services-page`
+2. Commit and push the branch, then open a pull request on GitHub.
+3. Check the Netlify preview link on the pull request.
+4. Merge when it looks good. The live site updates automatically.
